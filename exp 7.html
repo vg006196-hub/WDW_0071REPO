@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website Navigation</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 20px;
+      font-family: "Times New Roman", Times, serif;
+      background-color: #ffffff;
+    }
+
+    .page-frame {
+      border: 1px solid #222222;
+      padding: 6px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .header-bar {
+      background-color: #d3d3d3;
+      text-align: center;
+      padding: 10px 12px;
+      font-size: 16px;
+      color: #000000;
+      margin-bottom: 12px;
+    }
+
+    .header-bar .highlight {
+      color: #e53935;
+    }
+
+    .nav-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .nav-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .nav-btn {
+      display: inline-block;
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 15px;
+      padding: 8px 6px;
+      line-height: 1.2;
+    }
+
+    .nav-btn.public {
+      background-color: #add8e6;
+    }
+
+    .nav-btn.user {
+      background-color: #90ee90;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-frame">
+    <div class="header-bar">
+      My <span class="highlight">Website</span> Navigation
+    </div>
+
+    <nav aria-label="Primary Navigation" class="nav-row">
+      <a href="#home" class="nav-btn public">Home</a>
+      <a href="#about" class="nav-btn public">About</a>
+      <a href="#services" class="nav-btn public">Services</a>
+      <a href="#contact" class="nav-btn public">Contact</a>
+    </nav>
+
+    <nav aria-label="Account Navigation" class="nav-row">
+      <a href="#dashboard" class="nav-btn user">Dashboard</a>
+      <a href="#profile" class="nav-btn user">Profile</a>
+      <a href="#messages" class="nav-btn user">Messages</a>
+      <a href="#logout" class="nav-btn user">Logout</a>
+    </nav>
+  </div>
+</body>
+</html>
