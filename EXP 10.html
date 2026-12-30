@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEase Website</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        /* Main Navigation Bar */
+
+        .navbar {
+            background-color: #222;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 25px;
+        }
+
+        /* Logo */
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        /* Navigation Links */
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        /* Cart and Login */
+
+        .right-menu {
+            display: flex;
+            gap: 25px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        /* Hamburger Icon */
+
+        .menu-toggle {
+            display: none;
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 35px;
+            cursor: pointer;
+        }
+
+        /* Welcome Section */
+
+        .content {
+            padding: 10px 0;
+        }
+
+        .content h1 {
+            font-size: 26px;
+        }
+
+        .content p {
+            font-size: 16px;
+        }
+
+        /* Tablet View */
+
+        @media screen and (max-width: 1024px) {
+
+            .navbar {
+                padding: 18px;
+            }
+
+            .nav-links {
+                gap: 15px;
+            }
+
+            .logo {
+                font-size: 24px;
+            }
+
+        }
+
+        /* Mobile View */
+
+        @media screen and (max-width: 600px) {
+
+            .navbar {
+                position: relative;
+                display: flex;
+                justify-content: space-between;
+                padding: 20px;
+            }
+
+            .logo {
+                font-size: 25px;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: #333;
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+                padding: 40px 0;
+            }
+
+            /* Show menu when clicked */
+
+            .menu-toggle:checked ~ .nav-links {
+                display: flex;
+            }
+
+            .right-menu {
+                gap: 15px;
+                font-size: 15px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            ShopEase
+        </div>
+
+        <!-- Hamburger Menu -->
+
+        <input type="checkbox" id="menu" class="menu-toggle">
+
+        <label for="menu" class="hamburger">
+            ☰
+        </label>
+
+        <!-- Navigation Links -->
+
+        <ul class="nav-links">
+
+            <li><a href="#">Home</a></li>
+
+            <li><a href="#">Products</a></li>
+
+            <li><a href="#">Categories</a></li>
+
+            <li><a href="#">Deals</a></li>
+
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+
+        <!-- Right Menu -->
+
+        <div class="right-menu">
+
+            <span>Cart 🛒</span>
+
+            <span>Login</span>
+
+        </div>
+
+    </nav>
+
+    <!-- Welcome Section -->
+
+    <div class="content">
+
+        <h1>Welcome to ShopEase!</h1>
+
+        <p>
+            Your one-stop destination for all shopping needs.
+        </p>
+
+    </div>
+
+</body>
+</html>

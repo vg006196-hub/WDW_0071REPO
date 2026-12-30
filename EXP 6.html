@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEasy</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f6fa;
+            margin: 20px;
+            padding: 0;
+            border: 2px solid #333;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin: 15px;
+            font-size: 28px;
+        }
+
+        .product-card {
+            background-color: white;
+            width: 380px;
+            margin: 20px auto;
+            padding: 12px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .product-image {
+            height: 200px;
+            background-color: #eee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .product-image svg {
+            width: 250px;
+            height: 200px;
+        }
+
+        h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            color: gray;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .price {
+            color: #087443;
+            font-weight: bold;
+        }
+
+        .old-price {
+            color: gray;
+            text-decoration: line-through;
+            margin-left: 10px;
+        }
+
+        button {
+            background-color: #0874d1;
+            color: white;
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 12px;
+        }
+
+        button:hover {
+            background-color: #005bb5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        ShopEasy
+    </header>
+
+    <div class="product-card">
+
+        <div class="product-image">
+            <svg viewBox="0 0 250 200" xmlns="http://www.w3.org/2000/svg">
+                <path d="M75 10 L45 10 L10 45 L35 75
+                L55 60 L55 200 L195 200 L195 60
+                L215 75 L240 45 L205 10 L175 10
+                Q125 35 75 10 Z"
+                fill="#087b50"/>
+            </svg>
+        </div>
+
+        <h3>Classic Cotton T-Shirt</h3>
+
+        <p>
+            Soft, breathable cotton. Regular fit.
+            Available in multiple colors.
+        </p>
+
+        <div>
+            <span class="price">₹799</span>
+            <span class="old-price">₹1,199</span>
+        </div>
+
+        <button>Add to Cart</button>
+
+    </div>
+
+</body>
+</html>
